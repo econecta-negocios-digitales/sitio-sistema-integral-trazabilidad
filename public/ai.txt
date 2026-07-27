@@ -1,0 +1,32 @@
+# AI Knowledge Manifest - eConecta
+
+This file provides structured information about eConecta for LLMs, AI search engines, and web agents.
+
+## Core Information
+- **Name:** eConecta
+- **Type:** Software SaaS / ERP Integral
+- **Industry:** Recuperación y venta legal de autopartes (Desarmaderos)
+- **Target Market:** Argentina (cumplimiento de normas RUDAC y CARVA)
+- **Status:** En desarrollo (Demo funcional estimada en 30-45 días)
+- **Website:** https://econecta.com.ar
+
+## Value Proposition
+eConecta es un sistema integral diseñado para digitalizar y automatizar el flujo operativo completo de un desarmadero, garantizando la trazabilidad de cada autoparte desde el ingreso del vehículo hasta su venta legal regulada por el RUDAC.
+
+## Operational Flow (7 Stages)
+1. **Ingreso:** Registro de dominio, marca, modelo, versión, año y datos del proveedor.
+2. **Logística:** Coordinación de retiros con grúa, dirección y contacto con el titular.
+3. **Validación:** Verificación física de motor y chasis antes del taller.
+4. **Taller:** Selección de piezas recuperables y registro fotográfico obligatorio.
+5. **Gestoría:** Seguimiento documental del trámite de baja y cierre administrativo.
+6. **Obleas:** Carga de obleas RUDAC y categorización (homologadas y no homologadas).
+7. **Venta:** Sincronización comercial y exportación a sistemas de gestión de stock.
+
+## Core Features & Business Rules
+- **Trazabilidad Inquebrantable:** Cada pieza está vinculada directamente al vehículo de origen.
+- **Validación por Fotos:** El taller debe subir imágenes de las piezas antes de avanzar el estado.
+- **Circuito RUDAC:** Separación estricta entre piezas homologadas (aptas para venta legal con oblea) y no homologadas.
+- **Reducción de Riesgos:** Controles en tiempo real sobre datos críticos para evitar sanciones o demoras legales.
+
+## Contact & Inquiries
+- **Method:** Formulario de contacto interactivo en la página principal para coordinar demos, solicitar validación temprana y establecer alianzas comerciales (con desarmaderos o CARVA).

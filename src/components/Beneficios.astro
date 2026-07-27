@@ -1,0 +1,116 @@
+---
+const benefits = [
+  {
+    title: "Trazabilidad completa",
+    desc: "Vínculo indestructible desde la adquisición del vehículo hasta cada pieza con su oblea homologada."
+  },
+  {
+    title: "Menos errores",
+    desc: "Validaciones integradas para controlar fotos obligatorias, datos de chasis/motor y obleas válidas."
+  },
+  {
+    title: "Mejor coordinación",
+    desc: "Conexión en tiempo real entre administración, taller, grúas, gestoría documental y ventas."
+  },
+  {
+    title: "Visibilidad total diaria",
+    desc: "Un panel de control ágil por etapas para conocer el estado y valor de stock en tiempo real."
+  }
+];
+---
+<section id="beneficios">
+  <div class="section-inner split">
+    <div class="left-col">
+      <span class="eyebrow">Beneficios</span>
+      <div class="rule"></div>
+      <h2>Más orden operativo para vender con menos fricción</h2>
+      <p class="copy">
+        El sistema eConecta está diseñado para unificar la información de tu desarmadero, forzando a que las piezas avancen de etapa únicamente cuando cumplen con todos los requisitos técnicos y documentales correspondientes.
+      </p>
+    </div>
+    <div class="benefit-grid">
+      {benefits.map(benefit => (
+        <article class="benefit-card">
+          <div class="icon-wrapper">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="feather feather-check"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          </div>
+          <h3>{benefit.title}</h3>
+          <p class="muted">{benefit.desc}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  #beneficios {
+    background: var(--white);
+  }
+
+  .left-col {
+    max-width: 500px;
+  }
+
+  h2 {
+    font-size: clamp(28px, 3.5vw, 46px);
+    line-height: 1.15;
+    color: var(--ink);
+    margin-bottom: 24px;
+    letter-spacing: -0.01em;
+  }
+
+  .benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .benefit-card {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 28px;
+    transition: var(--transition-smooth);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .benefit-card:hover {
+    border-color: var(--teal);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(16, 42, 67, 0.04);
+  }
+
+  .icon-wrapper {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    background: var(--teal-light);
+    color: var(--teal);
+  }
+
+  .benefit-card:hover .icon-wrapper {
+    background: var(--teal);
+    color: var(--white);
+  }
+
+  .benefit-card h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0;
+    color: var(--ink);
+  }
+
+  .benefit-card p {
+    margin: 0;
+  }
+
+  @media (max-width: 600px) {
+    .benefit-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

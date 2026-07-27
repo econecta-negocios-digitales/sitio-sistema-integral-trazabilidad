@@ -1,0 +1,103 @@
+---
+---
+<section id="problema">
+  <div class="section-inner split">
+    <div class="context-container">
+      <span class="eyebrow">Contexto</span>
+      <div class="rule"></div>
+      <h2>El circuito del desarmadero es demasiado importante para vivir disperso</h2>
+      <p class="copy">
+        La compra de vehículos siniestrados o dados de baja, la recuperación de piezas, la documentación y la homologación atraviesan varias áreas. Cuando ese proceso queda en papeles, planillas, mensajes y sistemas parciales, se vuelve difícil saber dónde está cada unidad y qué puede venderse legalmente.
+      </p>
+    </div>
+    <div class="problem-list">
+      <div class="problem-card">
+        <div class="problem-num">01</div>
+        <div class="problem-body">
+          <h3>Información fragmentada</h3>
+          <p class="muted">Administración, taller, gestoría, grúa y venta trabajan con datos que no siempre están sincronizados.</p>
+        </div>
+      </div>
+      <div class="problem-card">
+        <div class="problem-num">02</div>
+        <div class="problem-body">
+          <h3>Riesgo documental</h3>
+          <p class="muted">Un dato incompleto, una foto faltante o una pieza mal registrada puede frenar el circuito operativo e iniciar contingencias legales.</p>
+        </div>
+      </div>
+      <div class="problem-card">
+        <div class="problem-num">03</div>
+        <div class="problem-body">
+          <h3>Poca visibilidad diaria</h3>
+          <p class="muted">Sin un tablero claro, el estado real de cada vehículo depende de consultas manuales, planillas informales y pérdidas de tiempo.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  #problema {
+    background: var(--white);
+  }
+
+  .context-container {
+    max-width: 500px;
+  }
+
+  h2 {
+    font-size: clamp(28px, 3.5vw, 46px);
+    line-height: 1.15;
+    color: var(--ink);
+    margin-bottom: 24px;
+    letter-spacing: -0.01em;
+  }
+
+  .problem-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .problem-card {
+    display: flex;
+    gap: 20px;
+    padding: 24px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    transition: var(--transition-smooth);
+  }
+
+  .problem-card:hover {
+    transform: translateX(6px);
+    border-color: rgba(0, 166, 166, 0.3);
+    box-shadow: 0 4px 20px rgba(16, 42, 67, 0.05);
+  }
+
+  .problem-num {
+    font-family: var(--font-heading);
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--teal);
+    line-height: 1;
+    opacity: 0.8;
+  }
+
+  .problem-body h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: var(--ink);
+  }
+
+  .problem-body p {
+    margin: 0;
+  }
+
+  @media (max-width: 900px) {
+    .problem-card:hover {
+      transform: none;
+    }
+  }
+</style>

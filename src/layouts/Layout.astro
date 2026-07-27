@@ -1,0 +1,278 @@
+---
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = "eConecta | Sistema integral para desarmaderos",
+  description = "Sistema integral de eConecta para la gestión de recuperadores, trazabilidad RUDAC y venta legal de autopartes en Argentina."
+} = Astro.props;
+
+const canonicalURL = new URL(Astro.url.pathname, Astro.site || "https://econecta.com.ar");
+const ogImage = new URL("/hero-autopartes.png", canonicalURL);
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+    <link rel="canonical" href={canonicalURL} />
+
+    <!-- SEO Meta Tags -->
+    <title>{title}</title>
+    <meta name="description" content={description} />
+
+    <!-- OpenGraph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalURL} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={ogImage} />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content={canonicalURL} />
+    <meta property="twitter:title" content={title} />
+    <meta property="twitter:description" content={description} />
+    <meta property="twitter:image" content={ogImage} />
+
+    <!-- Google Fonts (Aesthetics Upgrade) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet" />
+
+    <!-- JSON-LD Structured Data for AIs (Software Schema) -->
+    <script type="application/ld+json" is:inline>
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "@id": "https://econecta.com.ar/#software",
+        "name": "eConecta",
+        "operatingSystem": "Web",
+        "applicationCategory": "BusinessApplication",
+        "description": "Sistema integral para la gestión de recuperadores, trazabilidad de piezas, carga de obleas y venta legal en desarmaderos en cumplimiento con RUDAC en Argentina.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "ARS",
+          "description": "Modelo de licenciamiento por única vez y mantenimiento mensual bajo cotización."
+        },
+        "author": {
+          "@type": "Organization",
+          "name": "eConecta",
+          "url": "https://econecta.com.ar"
+        },
+        "featureList": [
+          "Ingreso y Logística de vehículos siniestrados o de baja",
+          "Validación física de motor y chasis",
+          "Taller de despiece con registro fotográfico obligatorio",
+          "Gestoría documental y trámites administrativos de baja",
+          "Carga y homologación de obleas RUDAC",
+          "Sincronización de disponibilidad comercial para venta formal"
+        ]
+      }
+    </script>
+
+    <!-- JSON-LD Structured Data for FAQs (Highly readable for AI search engines) -->
+    <script type="application/ld+json" is:inline>
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Qué es eConecta y para qué sirve?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "eConecta es un sistema integral para desarmaderos y recuperadores de autopartes en Argentina. Permite gestionar todo el ciclo operativo, desde el ingreso de vehículos dados de baja o siniestrados hasta la venta legal de piezas homologadas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿El sistema es compatible con las regulaciones RUDAC?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, el sistema está diseñado específicamente en torno al circuito RUDAC. Permite registrar piezas autorizadas, subir fotos obligatorias de despiece, homologar obleas y asegurar que solo las piezas habilitadas avancen hacia la venta legal formal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuánto tiempo toma implementar eConecta en un desarmadero?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Actualmente el producto se encuentra en desarrollo. Estimamos contar con una demo funcional en un plazo de 30 a 45 días. Los desarmaderos interesados pueden sumarse a nuestra fase de validación temprana a través del formulario de contacto."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo funciona el modelo de licenciamiento comercial?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "El modelo comercial inicial consta de un pago por implementación por única vez y un costo mensual fijo por mantenimiento y soporte."
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>
+
+<style is:global>
+  :root {
+    --ink: #102a43;
+    --ink-2: #334e68;
+    --muted: #627d98;
+    --line: #d9e2ec;
+    --paper: #f7fafc;
+    --white: #ffffff;
+    --teal: #00a6a6;
+    --teal-dark: #008787;
+    --teal-light: #e6f6f6;
+    --green: #4caf50;
+    --green-light: #e8f5e9;
+    --navy: #12355b;
+    --amber: #f5a623;
+    --font-heading: 'Outfit', 'Aptos', sans-serif;
+    --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    color: var(--ink);
+    background: var(--white);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    margin-top: 0;
+    font-weight: 700;
+  }
+
+  p {
+    margin-top: 0;
+  }
+
+  /* Clases de Utilidad Globales */
+  .section-inner {
+    max-width: 1140px;
+    margin: 0 auto;
+  }
+
+  .split {
+    display: grid;
+    grid-template-columns: minmax(0, 0.95fr) minmax(280px, 1.05fr);
+    gap: clamp(36px, 6vw, 86px);
+    align-items: start;
+  }
+
+  .eyebrow {
+    margin: 0 0 20px;
+    color: var(--teal);
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+  }
+
+  .rule {
+    width: 60px;
+    height: 4px;
+    margin: 0 0 24px;
+    background: var(--teal);
+    border-radius: 2px;
+  }
+
+  .copy {
+    color: var(--ink-2);
+    font-size: clamp(17px, 1.8vw, 20px);
+    line-height: 1.6;
+  }
+
+  .muted {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 12px 24px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    font-weight: 700;
+    font-family: var(--font-heading);
+    font-size: 15px;
+    cursor: pointer;
+    transition: var(--transition-smooth);
+  }
+
+  .button.primary {
+    border-color: var(--teal);
+    background: var(--teal);
+    color: var(--white);
+  }
+
+  .button.primary:hover {
+    background: var(--teal-dark);
+    border-color: var(--teal-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 166, 166, 0.25);
+  }
+
+  .button.secondary {
+    background: transparent;
+    color: var(--white);
+    border-color: rgba(255, 255, 255, 0.4);
+  }
+
+  .button.secondary:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: var(--white);
+    transform: translateY(-2px);
+  }
+
+  .band {
+    background: var(--paper);
+  }
+
+  section {
+    padding: 96px clamp(20px, 5vw, 72px);
+  }
+
+  @media (max-width: 900px) {
+    .split {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+    section {
+      padding: 64px 20px;
+    }
+  }
+</style>

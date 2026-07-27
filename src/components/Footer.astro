@@ -1,0 +1,159 @@
+---
+const currentYear = new Date().getFullYear();
+---
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="brand-title">eConecta</div>
+      <p class="muted font-small">
+        Transformando la trazabilidad operativa y comercial para desarmaderos habilitados en la República Argentina.
+      </p>
+    </div>
+    
+    <div class="footer-links">
+      <div class="link-group">
+        <h4>Plataforma</h4>
+        <a href="#problema">El Problema</a>
+        <a href="#flujo">Flujo Operativo</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#rudac">Circuito RUDAC</a>
+      </div>
+      <div class="link-group">
+        <h4>Contacto</h4>
+        <a href="#avance">Estado del Producto</a>
+        <a href="#preguntas">Preguntas Frecuentes</a>
+        <a href="#contacto">Solicitar Demo</a>
+      </div>
+    </div>
+  </div>
+  
+  <div class="footer-bottom">
+    <p>&copy; {currentYear} eConecta. Todos los derechos reservados. Sistema Integral en desarrollo activo.</p>
+    <div class="legal-links">
+      <a href="/robots.txt" target="_blank">Robots.txt</a>
+      <span class="dot-separator">&middot;</span>
+      <a href="/ai.txt" target="_blank">Manifest AI</a>
+      <span class="dot-separator">&middot;</span>
+      <a href="/sitemap-index.xml" target="_blank">Sitemap</a>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    background: var(--paper);
+    border-top: 1px solid var(--line);
+    padding: 64px clamp(20px, 5vw, 72px) 32px;
+  }
+
+  .footer-inner {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 48px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .footer-brand {
+    max-width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .brand-title {
+    font-size: 22px;
+    font-weight: 800;
+    font-family: var(--font-heading);
+    color: var(--ink);
+    letter-spacing: -0.02em;
+  }
+
+  .font-small {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .footer-links {
+    display: flex;
+    gap: 64px;
+  }
+
+  .link-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .link-group h4 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--ink-2);
+    margin: 0 0 4px;
+    font-weight: 700;
+  }
+
+  .link-group a {
+    font-size: 14px;
+    color: var(--muted);
+    transition: var(--transition-smooth);
+  }
+
+  .link-group a:hover {
+    color: var(--teal);
+  }
+
+  .footer-bottom {
+    max-width: 1140px;
+    margin: 32px auto 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: var(--muted);
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .footer-bottom p {
+    margin: 0;
+  }
+
+  .legal-links {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .legal-links a {
+    color: var(--muted);
+    transition: var(--transition-smooth);
+  }
+
+  .legal-links a:hover {
+    color: var(--teal);
+  }
+
+  .dot-separator {
+    color: var(--line);
+  }
+
+  @media (max-width: 768px) {
+    .footer-inner {
+      flex-direction: column;
+      gap: 32px;
+    }
+    .footer-links {
+      gap: 32px;
+      justify-content: space-between;
+      width: 100%;
+    }
+    .footer-bottom {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+</style>

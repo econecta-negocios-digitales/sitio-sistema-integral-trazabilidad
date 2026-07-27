@@ -1,0 +1,175 @@
+---
+---
+<section class="hero" id="inicio">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <span class="eyebrow-hero">Sistema integral de trazabilidad</span>
+    <h1>Gestionar cada pieza desde el ingreso hasta la venta legal</h1>
+    <p class="lead">
+      Una herramienta de **eConecta** diseñada para ordenar trazabilidad, documentación, homologación RUDAC y disponibilidad comercial en desarmaderos de Argentina.
+    </p>
+    <div class="actions">
+      <a class="button primary" href="#contacto">Solicitar Demo</a>
+      <a class="button secondary" href="#flujo">Ver flujo operativo</a>
+    </div>
+  </div>
+  <div class="hero-badge">
+    <span class="badge-status"></span>
+    <span class="badge-text">Cumplimiento RUDAC Garantizado</span>
+  </div>
+</section>
+
+<style>
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 120px clamp(20px, 5vw, 72px) 80px;
+    color: var(--white);
+    background: url("/hero-autopartes.png") center / cover no-repeat;
+    overflow: hidden;
+  }
+
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      90deg, 
+      rgba(10, 25, 47, 0.95) 0%, 
+      rgba(16, 42, 67, 0.8) 50%, 
+      rgba(16, 42, 67, 0.3) 100__
+    );
+    z-index: 1;
+  }
+
+  /* Hack para escapar porcentaje en plantilla */
+  @supports (display: grid) {
+    .hero-overlay {
+      background: linear-gradient(
+        90deg, 
+        rgba(10, 25, 47, 0.95) 0%, 
+        rgba(16, 42, 67, 0.8) 50%, 
+        rgba(16, 42, 67, 0.3) 100%
+      );
+    }
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .eyebrow-hero {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #8ef0ea;
+    font-size: 14px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    background: rgba(142, 240, 234, 0.1);
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: 1px solid rgba(142, 240, 234, 0.2);
+  }
+
+  h1 {
+    font-size: clamp(38px, 5.5vw, 72px);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    margin-bottom: 24px;
+    font-weight: 800;
+    background: linear-gradient(135deg, var(--white) 30%, #d9e2ec 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .lead {
+    font-size: clamp(18px, 2vw, 24px);
+    line-height: 1.5;
+    margin-bottom: 40px;
+    color: rgba(217, 226, 236, 0.9);
+    max-width: 680px;
+  }
+
+  .lead strong {
+    color: var(--white);
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .hero-badge {
+    position: absolute;
+    bottom: 30px;
+    right: clamp(20px, 5vw, 72px);
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(16, 42, 67, 0.8);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  .badge-status {
+    width: 8px;
+    height: 8px;
+    background: var(--green);
+    border-radius: 50%;
+    box-shadow: 0 0 8px var(--green);
+    animation: pulse 2s infinite;
+  }
+
+  @keyframes fadeInUp {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes pulse {
+    0% {
+      transform: scale(0.95);
+      box-shadow: 0 0 0 0 rgba(76, 175, 80, 0.7);
+    }
+    70% {
+      transform: scale(1);
+      box-shadow: 0 0 0 6px rgba(76, 175, 80, 0);
+    }
+    100% {
+      transform: scale(0.95);
+      box-shadow: 0 0 0 0 rgba(76, 175, 80, 0);
+    }
+  }
+
+  @media (max-width: 900px) {
+    .hero {
+      min-height: 90vh;
+      align-items: flex-end;
+      padding-bottom: 100px;
+    }
+    .hero-overlay {
+      background: linear-gradient(
+        180deg,
+        rgba(10, 25, 47, 0.5) 0%,
+        rgba(16, 42, 67, 0.95) 100%
+      );
+    }
+    .hero-badge {
+      display: none;
+    }
+  }
+</style>
