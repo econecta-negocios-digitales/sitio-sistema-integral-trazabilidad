@@ -2,7 +2,7 @@
 User-agent: *
 Allow: /
 
-# Permitir a los agentes de IA indexar el contenido para responder correctamente sobre eConecta
+# Permitir a los agentes de IA indexar el contenido para responder correctamente sobre TRAC
 User-agent: GPTBot
 Allow: /
 

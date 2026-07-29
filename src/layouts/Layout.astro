@@ -5,8 +5,8 @@ interface Props {
 }
 
 const {
-  title = "eConecta | Sistema integral para desarmaderos",
-  description = "Sistema integral de eConecta para la gestión de recuperadores, trazabilidad RUDAC y venta legal de autopartes en Argentina."
+  title = "TRAC | Gestión y trazabilidad de autopartes para desarmaderos",
+  description = "Solución desarrollada por eConecta para ordenar ingreso de vehículos, documentación, despiece, homologación RUDAC, stock y disponibilidad comercial de autopartes."
 } = Astro.props;
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site || "https://econecta.com.ar");
@@ -18,7 +18,7 @@ const ogImage = new URL("/hero-autopartes.png", canonicalURL);
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/brand/econecta-trac-favicon.svg" />
     <meta name="generator" content={Astro.generator} />
     <link rel="canonical" href={canonicalURL} />
 
@@ -40,39 +40,39 @@ const ogImage = new URL("/hero-autopartes.png", canonicalURL);
     <meta property="twitter:description" content={description} />
     <meta property="twitter:image" content={ogImage} />
 
-    <!-- Google Fonts (Aesthetics Upgrade) -->
+    <!-- Brand typography -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
 
     <!-- JSON-LD Structured Data for AIs (Software Schema) -->
     <script type="application/ld+json" is:inline>
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "@id": "https://econecta.com.ar/#software",
-        "name": "eConecta",
+        "@id": "https://econecta.com.ar/#trac",
+        "name": "TRAC",
         "operatingSystem": "Web",
         "applicationCategory": "BusinessApplication",
-        "description": "Sistema integral para la gestión de recuperadores, trazabilidad de piezas, carga de obleas y venta legal en desarmaderos en cumplimiento con RUDAC en Argentina.",
+        "description": "Solución para ordenar ingreso de vehículos, documentación, despiece, homologación RUDAC, stock y disponibilidad comercial de autopartes en desarmaderos.",
         "offers": {
           "@type": "Offer",
           "price": "0",
           "priceCurrency": "ARS",
-          "description": "Modelo de licenciamiento por única vez y mantenimiento mensual bajo cotización."
+          "description": "Información comercial bajo consulta."
         },
-        "author": {
+        "provider": {
           "@type": "Organization",
           "name": "eConecta",
-          "url": "https://econecta.com.ar"
+          "url": "https://www.econecta.com.ar"
         },
         "featureList": [
-          "Ingreso y Logística de vehículos siniestrados o de baja",
-          "Validación física de motor y chasis",
-          "Taller de despiece con registro fotográfico obligatorio",
-          "Gestoría documental y trámites administrativos de baja",
-          "Carga y homologación de obleas RUDAC",
-          "Sincronización de disponibilidad comercial para venta formal"
+          "Ingreso y logística de vehículos",
+          "Registro de documentación operativa",
+          "Taller de despiece con registro fotográfico",
+          "Gestoría documental y seguimiento de pendientes",
+          "Registro de obleas y estados RUDAC",
+          "Stock y disponibilidad comercial consultable"
         ]
       }
     </script>
@@ -85,34 +85,42 @@ const ogImage = new URL("/hero-autopartes.png", canonicalURL);
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "¿Qué es eConecta y para qué sirve?",
+            "name": "¿Qué es TRAC?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "eConecta es un sistema integral para desarmaderos y recuperadores de autopartes en Argentina. Permite gestionar todo el ciclo operativo, desde el ingreso de vehículos dados de baja o siniestrados hasta la venta legal de piezas homologadas."
+              "text": "eConecta TRAC es una solución para ordenar la gestión y trazabilidad operativa de autopartes en desarmaderos. Centraliza información del vehículo, documentación, despiece, obleas, stock y disponibilidad comercial."
             }
           },
           {
             "@type": "Question",
-            "name": "¿El sistema es compatible con las regulaciones RUDAC?",
+            "name": "¿Para qué tipo de desarmadero está pensado?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sí, el sistema está diseñado específicamente en torno al circuito RUDAC. Permite registrar piezas autorizadas, subir fotos obligatorias de despiece, homologar obleas y asegurar que solo las piezas habilitadas avancen hacia la venta legal formal."
+              "text": "Está pensado para organizaciones que necesitan ordenar procesos entre administración, logística, taller, gestoría documental, stock y ventas, especialmente cuando trabajan con autopartes homologadas."
             }
           },
           {
             "@type": "Question",
-            "name": "¿Cuánto tiempo toma implementar eConecta en un desarmadero?",
+            "name": "¿Cómo se relaciona con RUDAC?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Actualmente el producto se encuentra en desarrollo. Estimamos contar con una demo funcional en un plazo de 30 a 45 días. Los desarmaderos interesados pueden sumarse a nuestra fase de validación temprana a través del formulario de contacto."
+              "text": "eConecta TRAC acompaña el registro de obleas, estados de homologación, fotos y pendientes asociados a cada autoparte, para que esa información pueda consultarse dentro del flujo operativo."
             }
           },
           {
             "@type": "Question",
-            "name": "¿Cómo funciona el modelo de licenciamiento comercial?",
+            "name": "¿TRAC reemplaza controles legales o administrativos?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "El modelo comercial inicial consta de un pago por implementación por única vez y un costo mensual fijo por mantenimiento y soporte."
+              "text": "No. eConecta TRAC organiza información, estados y registros operativos. Cada empresa debe mantener sus controles legales, administrativos y documentales correspondientes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Puede trabajar junto a sistemas de gestión existentes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "eConecta TRAC puede trabajar junto a procesos o sistemas de gestión existentes. La solución está preparada para integrarse con otras herramientas mediante mínimas personalizaciones, según el alcance y las necesidades operativas de cada desarmadero."
             }
           }
         ]
@@ -126,22 +134,24 @@ const ogImage = new URL("/hero-autopartes.png", canonicalURL);
 
 <style is:global>
   :root {
-    --ink: #102a43;
+    --ink: #0d2c48;
     --ink-2: #334e68;
-    --muted: #627d98;
+    --muted: #5d7185;
     --line: #d9e2ec;
-    --paper: #f7fafc;
+    --paper: #f4f7fa;
+    --paper-strong: #e9eff5;
     --white: #ffffff;
-    --teal: #00a6a6;
-    --teal-dark: #008787;
-    --teal-light: #e6f6f6;
-    --green: #4caf50;
-    --green-light: #e8f5e9;
-    --navy: #12355b;
-    --amber: #f5a623;
-    --font-heading: 'Outfit', 'Aptos', sans-serif;
+    --teal: #0b8f6a;
+    --teal-dark: #076f53;
+    --teal-light: #e7f3ef;
+    --green: #0b8f6a;
+    --green-light: #e7f3ef;
+    --navy: #0d2c48;
+    --amber: #fba723;
+    --font-heading: 'Montserrat', 'Aptos', sans-serif;
     --font-body: 'Inter', system-ui, -apple-system, sans-serif;
-    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-smooth: all 0.22s ease;
+    --shadow-soft: 0 18px 48px rgba(13, 44, 72, 0.08);
   }
 
   * {
@@ -170,6 +180,7 @@ const ogImage = new URL("/hero-autopartes.png", canonicalURL);
     font-family: var(--font-heading);
     margin-top: 0;
     font-weight: 700;
+    letter-spacing: 0;
   }
 
   p {
@@ -195,15 +206,27 @@ const ogImage = new URL("/hero-autopartes.png", canonicalURL);
     font-size: 13px;
     font-weight: 800;
     text-transform: uppercase;
-    letter-spacing: 0.1em;
+    letter-spacing: 0.08em;
   }
 
   .rule {
-    width: 60px;
-    height: 4px;
+    position: relative;
+    width: 72px;
+    height: 3px;
     margin: 0 0 24px;
     background: var(--teal);
-    border-radius: 2px;
+    border-radius: 999px;
+  }
+
+  .rule::after {
+    content: "";
+    position: absolute;
+    right: -14px;
+    top: 0;
+    width: 8px;
+    height: 3px;
+    background: var(--amber);
+    border-radius: 999px;
   }
 
   .copy {
@@ -225,7 +248,7 @@ const ogImage = new URL("/hero-autopartes.png", canonicalURL);
     min-height: 48px;
     padding: 12px 24px;
     border: 1px solid rgba(255, 255, 255, 0.3);
-    border-radius: 8px;
+    border-radius: 6px;
     font-weight: 700;
     font-family: var(--font-heading);
     font-size: 15px;
@@ -242,20 +265,18 @@ const ogImage = new URL("/hero-autopartes.png", canonicalURL);
   .button.primary:hover {
     background: var(--teal-dark);
     border-color: var(--teal-dark);
-    transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(0, 166, 166, 0.25);
+    box-shadow: 0 8px 18px rgba(11, 143, 106, 0.2);
   }
 
   .button.secondary {
-    background: transparent;
+    background: rgba(255, 255, 255, 0.06);
     color: var(--white);
-    border-color: rgba(255, 255, 255, 0.4);
+    border-color: rgba(255, 255, 255, 0.28);
   }
 
   .button.secondary:hover {
-    background: rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.12);
     border-color: var(--white);
-    transform: translateY(-2px);
   }
 
   .band {

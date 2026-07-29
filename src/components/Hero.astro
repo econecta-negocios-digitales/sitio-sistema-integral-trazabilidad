@@ -1,64 +1,76 @@
 ---
+const whatsappHref = "https://wa.me/5492914687954?text=Hola%2C%20quiero%20consultar%20por%20eConecta%20TRAC%20para%20ordenar%20la%20gesti%C3%B3n%20y%20trazabilidad%20operativa%20de%20mi%20desarmadero.";
 ---
 <section class="hero" id="inicio">
-  <div class="hero-overlay"></div>
+  <img
+    class="hero-image"
+    src="/hero-autopartes.png"
+    alt=""
+    loading="eager"
+    decoding="async"
+    aria-hidden="true"
+  />
+  <div class="hero-overlay" aria-hidden="true"></div>
   <div class="hero-content">
     <span class="eyebrow-hero">Sistema integral de trazabilidad</span>
-    <h1>Gestionar cada pieza desde el ingreso hasta la venta legal</h1>
+    <h1>Gestión y trazabilidad de autopartes para desarmaderos</h1>
     <p class="lead">
-      Una herramienta de **eConecta** diseñada para ordenar trazabilidad, documentación, homologación RUDAC y disponibilidad comercial en desarmaderos de Argentina.
+      TRAC es una solución desarrollada por <strong>eConecta</strong> para ordenar el ingreso del vehículo, la documentación, el despiece, la homologación RUDAC, el stock y la disponibilidad comercial de cada pieza.
     </p>
     <div class="actions">
-      <a class="button primary" href="#contacto">Solicitar Demo</a>
-      <a class="button secondary" href="#flujo">Ver flujo operativo</a>
+      <a class="button primary" href={whatsappHref} target="_blank" rel="noopener noreferrer">Consultar por WhatsApp</a>
+      <a class="button secondary" href="#beneficios">Ver beneficios</a>
     </div>
   </div>
   <div class="hero-badge">
     <span class="badge-status"></span>
-    <span class="badge-text">Cumplimiento RUDAC Garantizado</span>
+    <span class="badge-text">Circuito operativo trazable</span>
   </div>
 </section>
 
 <style>
   .hero {
     position: relative;
-    min-height: 100vh;
+    min-height: 92vh;
     display: flex;
     align-items: center;
     padding: 120px clamp(20px, 5vw, 72px) 80px;
     color: var(--white);
-    background: url("/hero-autopartes.png") center / cover no-repeat;
+    background: var(--navy);
     overflow: hidden;
+  }
+
+  .hero-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: 0;
+  }
+
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border: 18px solid rgba(255, 255, 255, 0.04);
+    z-index: 1;
   }
 
   .hero-overlay {
     position: absolute;
     inset: 0;
-    background: linear-gradient(
-      90deg, 
-      rgba(10, 25, 47, 0.95) 0%, 
-      rgba(16, 42, 67, 0.8) 50%, 
-      rgba(16, 42, 67, 0.3) 100__
-    );
+    background:
+      linear-gradient(90deg, rgba(13, 44, 72, 0.86) 0%, rgba(13, 44, 72, 0.66) 44%, rgba(13, 44, 72, 0.24) 100%),
+      rgba(13, 44, 72, 0.16);
     z-index: 1;
-  }
-
-  /* Hack para escapar porcentaje en plantilla */
-  @supports (display: grid) {
-    .hero-overlay {
-      background: linear-gradient(
-        90deg, 
-        rgba(10, 25, 47, 0.95) 0%, 
-        rgba(16, 42, 67, 0.8) 50%, 
-        rgba(16, 42, 67, 0.3) 100%
-      );
-    }
   }
 
   .hero-content {
     position: relative;
-    z-index: 2;
-    max-width: 800px;
+    z-index: 3;
+    max-width: 760px;
     opacity: 0;
     transform: translateY(20px);
     animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
@@ -67,26 +79,23 @@
   .eyebrow-hero {
     display: inline-block;
     margin-bottom: 20px;
-    color: #8ef0ea;
+    color: rgba(255, 255, 255, 0.86);
     font-size: 14px;
     font-weight: 800;
     text-transform: uppercase;
-    letter-spacing: 0.15em;
-    background: rgba(142, 240, 234, 0.1);
-    padding: 6px 14px;
-    border-radius: 20px;
-    border: 1px solid rgba(142, 240, 234, 0.2);
+    letter-spacing: 0.08em;
+    background: transparent;
+    padding: 0 0 0 18px;
+    border-left: 4px solid var(--amber);
   }
 
   h1 {
     font-size: clamp(38px, 5.5vw, 72px);
     line-height: 1.05;
-    letter-spacing: -0.02em;
+    letter-spacing: 0;
     margin-bottom: 24px;
     font-weight: 800;
-    background: linear-gradient(135deg, var(--white) 30%, #d9e2ec 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+    color: var(--white);
   }
 
   .lead {
@@ -115,11 +124,10 @@
     display: flex;
     align-items: center;
     gap: 10px;
-    background: rgba(16, 42, 67, 0.8);
-    backdrop-filter: blur(10px);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    padding: 10px 18px;
-    border-radius: 30px;
+    background: rgba(13, 44, 72, 0.62);
+    border-left: 4px solid var(--teal);
+    padding: 9px 16px;
+    border-radius: 6px;
     font-size: 13px;
     font-weight: 600;
   }
@@ -128,8 +136,8 @@
     width: 8px;
     height: 8px;
     background: var(--green);
-    border-radius: 50%;
-    box-shadow: 0 0 8px var(--green);
+    border-radius: 2px;
+    box-shadow: none;
     animation: pulse 2s infinite;
   }
 
@@ -143,15 +151,15 @@
   @keyframes pulse {
     0% {
       transform: scale(0.95);
-      box-shadow: 0 0 0 0 rgba(76, 175, 80, 0.7);
+      opacity: 0.65;
     }
     70% {
       transform: scale(1);
-      box-shadow: 0 0 0 6px rgba(76, 175, 80, 0);
+      opacity: 1;
     }
     100% {
       transform: scale(0.95);
-      box-shadow: 0 0 0 0 rgba(76, 175, 80, 0);
+      opacity: 0.65;
     }
   }
 
@@ -161,12 +169,13 @@
       align-items: flex-end;
       padding-bottom: 100px;
     }
+    .hero-image {
+      object-position: 62% center;
+    }
     .hero-overlay {
-      background: linear-gradient(
-        180deg,
-        rgba(10, 25, 47, 0.5) 0%,
-        rgba(16, 42, 67, 0.95) 100%
-      );
+      background:
+        linear-gradient(180deg, rgba(13, 44, 72, 0.22) 0%, rgba(13, 44, 72, 0.84) 52%, rgba(13, 44, 72, 0.9) 100%),
+        rgba(13, 44, 72, 0.18);
     }
     .hero-badge {
       display: none;

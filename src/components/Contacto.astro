@@ -1,211 +1,42 @@
 ---
+const whatsappHref = "https://wa.me/5492914687954?text=Hola%2C%20quiero%20consultar%20por%20eConecta%20TRAC%20para%20ordenar%20la%20gesti%C3%B3n%20y%20trazabilidad%20operativa%20de%20mi%20desarmadero.";
 ---
 <section id="contacto" class="band">
-  <div class="section-inner split">
-    <div class="form-info">
-      <span class="eyebrow">Contacto & Alianzas</span>
+  <div class="section-inner contact-panel">
+    <div class="contact-copy">
+      <span class="eyebrow">Contacto vía WhatsApp</span>
       <div class="rule"></div>
-      <h2>Construyamos la solución del sector juntos</h2>
+      <h2>Conversemos sobre el circuito operativo de tu desarmadero</h2>
       <p class="copy">
-        ¿Querés ser de los primeros desarmaderos en probar la demo, participar de la validación temprana, o tenés dudas de cómo se adapta eConecta a tus necesidades?
+        Si trabajás con autopartes homologadas y querés ordenar trazabilidad, documentación, homologación y disponibilidad comercial, eConecta TRAC puede ayudarte a centralizar el proceso operativo.
       </p>
-      
-      <div class="info-items">
-        <div class="info-item">
-          <div class="info-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-          </div>
-          <div>
-            <h4>Llamanos / Whatsapp</h4>
-            <p class="muted">+54 (11) 5555-0199</p>
-          </div>
-        </div>
-        <div class="info-item">
-          <div class="info-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-          </div>
-          <div>
-            <h4>Escribinos por Email</h4>
-            <p class="muted">contacto@econecta.com.ar</p>
-          </div>
-        </div>
-        <div class="info-item">
-          <div class="info-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          </div>
-          <div>
-            <h4>Horario de Atención</h4>
-            <p class="muted">Lunes a Viernes de 9:00 a 18:00 hs</p>
-          </div>
-        </div>
-      </div>
     </div>
 
-    <div class="form-container">
-      <form id="contactForm" class="contact-form" novalidate>
-        <div class="form-row">
-          <div class="form-group">
-            <label for="name">Nombre completo *</label>
-            <input type="text" id="name" name="name" required placeholder="Ej: Juan Pérez" />
-            <span class="error-message" id="nameError">El nombre es requerido.</span>
-          </div>
-        </div>
-
-        <div class="form-row split-form-row">
-          <div class="form-group">
-            <label for="company">Desarmadero / Empresa *</label>
-            <input type="text" id="company" name="company" required placeholder="Ej: Autopartes Warnes" />
-            <span class="error-message" id="companyError">La empresa es requerida.</span>
-          </div>
-          <div class="form-group">
-            <label for="vehicles">Vehículos procesados/mes</label>
-            <select id="vehicles" name="vehicles">
-              <option value="">Seleccionar rango...</option>
-              <option value="menos-de-10">Menos de 10</option>
-              <option value="10-30">De 10 a 30</option>
-              <option value="30-80">De 30 a 80</option>
-              <option value="mas-de-80">Más de 80</option>
-            </select>
-          </div>
-        </div>
-
-        <div class="form-row split-form-row">
-          <div class="form-group">
-            <label for="email">Correo electrónico *</label>
-            <input type="email" id="email" name="email" required placeholder="juan@empresa.com" />
-            <span class="error-message" id="emailError">Ingresa un correo electrónico válido.</span>
-          </div>
-          <div class="form-group">
-            <label for="phone">Teléfono de contacto *</label>
-            <input type="tel" id="phone" name="phone" required placeholder="Ej: 11 5482-1234" />
-            <span class="error-message" id="phoneError">El teléfono es requerido.</span>
-          </div>
-        </div>
-
-        <div class="form-row">
-          <div class="form-group">
-            <label for="message">Mensaje / Consulta *</label>
-            <textarea id="message" name="message" rows="4" required placeholder="Contanos sobre tu desarmadero..."></textarea>
-            <span class="error-message" id="messageError">Por favor escribe tu consulta.</span>
-          </div>
-        </div>
-
-        <button type="submit" class="button primary submit-btn">
-          <span class="btn-text">Enviar consulta</span>
-          <span class="btn-spinner hidden"></span>
-        </button>
-
-        <!-- Status Messages -->
-        <div id="formSuccess" class="form-status success-status hidden">
-          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
-          <p>¡Gracias por contactarnos! Tu consulta ha sido enviada con éxito. Te responderemos a la brevedad.</p>
-        </div>
-        <div id="formError" class="form-status error-status hidden">
-          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
-          <p>Ocurrió un error al enviar el formulario. Por favor, reintenta o envianos un email directamente.</p>
-        </div>
-      </form>
+    <div class="contact-action">
+      <a class="button primary whatsapp-main" href={whatsappHref} target="_blank" rel="noopener noreferrer">
+        Consultar por WhatsApp
+      </a>
+      <p class="muted">+54 9 291 468-7954</p>
     </div>
   </div>
 </section>
 
-<script>
-  const form = document.getElementById('contactForm') as HTMLFormElement;
-  const successBox = document.getElementById('formSuccess') as HTMLDivElement;
-  const errorBox = document.getElementById('formError') as HTMLDivElement;
-  const submitBtn = form.querySelector('.submit-btn') as HTMLButtonElement;
-  const btnText = submitBtn.querySelector('.btn-text') as HTMLSpanElement;
-  const btnSpinner = submitBtn.querySelector('.btn-spinner') as HTMLSpanElement;
-
-  const fields = ['name', 'company', 'email', 'phone', 'message'];
-
-  form.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    
-    // Reset status
-    successBox.classList.add('hidden');
-    errorBox.classList.add('hidden');
-    
-    let isValid = true;
-
-    // Validate fields
-    fields.forEach(field => {
-      const input = document.getElementById(field) as HTMLInputElement | HTMLTextAreaElement;
-      const errorMsg = document.getElementById(`${field}Error`) as HTMLSpanElement;
-      
-      if (!input.value.trim()) {
-        input.classList.add('invalid');
-        errorMsg.classList.add('visible');
-        isValid = false;
-      } else if (field === 'email' && !validateEmail(input.value)) {
-        input.classList.add('invalid');
-        errorMsg.classList.add('visible');
-        isValid = false;
-      } else {
-        input.classList.remove('invalid');
-        errorMsg.classList.remove('visible');
-      }
-    });
-
-    if (!isValid) return;
-
-    // UI Loading state
-    submitBtn.disabled = true;
-    btnText.textContent = 'Enviando...';
-    btnSpinner.classList.remove('hidden');
-
-    // Gather Form Data
-    const formData = new FormData(form);
-    const data = Object.fromEntries(formData.entries());
-
-    try {
-      // Simulamos una petición API. En producción, apuntar a Web3Forms, Formspree o un endpoint propio.
-      await new Promise(resolve => setTimeout(resolve, 1500));
-      
-      // Success flow
-      successBox.classList.remove('hidden');
-      form.reset();
-      
-      // Reset invalid styles
-      fields.forEach(field => {
-        const input = document.getElementById(field) as HTMLInputElement | HTMLTextAreaElement;
-        input.classList.remove('invalid');
-      });
-    } catch (error) {
-      errorBox.classList.remove('hidden');
-      console.error(error);
-    } finally {
-      submitBtn.disabled = false;
-      btnText.textContent = 'Enviar consulta';
-      btnSpinner.classList.add('hidden');
-    }
-  });
-
-  // Real-time validation clear
-  fields.forEach(field => {
-    const input = document.getElementById(field) as HTMLInputElement | HTMLTextAreaElement;
-    const errorMsg = document.getElementById(`${field}Error`) as HTMLSpanElement;
-
-    input.addEventListener('input', () => {
-      if (input.value.trim()) {
-        if (field === 'email' && !validateEmail(input.value)) return;
-        input.classList.remove('invalid');
-        errorMsg.classList.remove('visible');
-      }
-    });
-  });
-
-  function validateEmail(email: string) {
-    const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    return re.test(String(email).toLowerCase());
-  }
-</script>
+<a class="whatsapp-float" href={whatsappHref} target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp">
+  <svg aria-hidden="true" viewBox="0 0 32 32" focusable="false">
+    <path d="M16 3.6c-6.8 0-12.3 5.4-12.3 12.1 0 2.2.6 4.4 1.8 6.3l-1.2 6.4 6.5-1.5c1.6.8 3.4 1.2 5.2 1.2 6.8 0 12.3-5.4 12.3-12.1S22.8 3.6 16 3.6Zm0 22.3c-1.7 0-3.2-.4-4.6-1.2l-.5-.3-3.8.9.7-3.8-.3-.5c-1.1-1.6-1.6-3.4-1.6-5.3 0-5.5 4.5-9.9 10.1-9.9s10.1 4.4 10.1 9.9-4.5 10.2-10.1 10.2Zm5.8-7.4c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2s-.8 1-.9 1.2c-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2.1-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.3 3.3 1.5 3.5c.2.2 2.5 3.8 6.1 5.3.9.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.3-.3-.4-.6-.6Z" />
+  </svg>
+</a>
 
 <style>
-  .form-info {
-    max-width: 500px;
-    display: flex;
-    flex-direction: column;
+  .contact-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 360px);
+    gap: clamp(32px, 6vw, 80px);
+    align-items: center;
+  }
+
+  .contact-copy {
+    max-width: 680px;
   }
 
   h2 {
@@ -213,192 +44,69 @@
     line-height: 1.15;
     color: var(--ink);
     margin-bottom: 24px;
-    letter-spacing: -0.01em;
+    letter-spacing: 0;
   }
 
-  .info-items {
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
-    margin-top: 32px;
-  }
-
-  .info-item {
-    display: flex;
-    gap: 16px;
-    align-items: center;
-  }
-
-  .info-icon {
-    display: grid;
-    place-items: center;
-    width: 40px;
-    height: 40px;
-    border-radius: 8px;
-    background: var(--teal-light);
-    color: var(--teal);
-    flex-shrink: 0;
-  }
-
-  .info-item h4 {
-    font-size: 15px;
-    font-weight: 700;
-    margin: 0 0 2px;
-    color: var(--ink);
-  }
-
-  .info-item p {
-    margin: 0;
-    font-size: 14px;
-  }
-
-  .form-container {
+  .contact-action {
     background: var(--white);
     border: 1px solid var(--line);
-    border-radius: 16px;
-    padding: 40px;
-    box-shadow: 0 4px 20px rgba(16, 42, 67, 0.03);
+    border-radius: 6px;
+    padding: 32px;
+    box-shadow: var(--shadow-soft);
   }
 
-  .contact-form {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-  }
-
-  .form-row {
+  .whatsapp-main {
     width: 100%;
+    margin-bottom: 14px;
   }
 
-  .split-form-row {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px;
-  }
-
-  .form-group {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-  }
-
-  .form-group label {
-    font-size: 13px;
+  .contact-action p {
+    margin: 0;
+    text-align: center;
     font-weight: 700;
     color: var(--ink-2);
   }
 
-  .form-group input,
-  .form-group select,
-  .form-group textarea {
-    padding: 12px 16px;
-    border: 1.5px solid var(--line);
-    border-radius: 8px;
-    font-family: var(--font-body);
-    font-size: 14px;
-    color: var(--ink);
-    background: var(--white);
-    outline: none;
+  .whatsapp-float {
+    position: fixed;
+    right: clamp(18px, 3vw, 32px);
+    bottom: clamp(18px, 3vw, 32px);
+    z-index: 120;
+    display: grid;
+    place-items: center;
+    width: 58px;
+    height: 58px;
+    color: var(--white);
+    background: var(--teal);
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 6px;
+    box-shadow: 0 14px 32px rgba(13, 44, 72, 0.24);
     transition: var(--transition-smooth);
   }
 
-  .form-group input::placeholder,
-  .form-group textarea::placeholder {
-    color: var(--muted);
-    opacity: 0.6;
+  .whatsapp-float:hover {
+    background: var(--teal-dark);
+    transform: translateY(-2px);
   }
 
-  .form-group input:focus,
-  .form-group select:focus,
-  .form-group textarea:focus {
-    border-color: var(--teal);
-    box-shadow: 0 0 0 4px rgba(0, 166, 166, 0.1);
+  .whatsapp-float svg {
+    width: 32px;
+    height: 32px;
+    fill: currentColor;
   }
 
-  .form-group input.invalid,
-  .form-group textarea.invalid {
-    border-color: #e53e3e;
-    background: #fff5f5;
-  }
-
-  .error-message {
-    font-size: 12px;
-    color: #e53e3e;
-    font-weight: 600;
-    margin-top: 2px;
-    display: none;
-  }
-
-  .error-message.visible {
-    display: block;
-  }
-
-  .submit-btn {
-    align-self: flex-start;
-    gap: 10px;
-  }
-
-  .btn-spinner {
-    width: 16px;
-    height: 16px;
-    border: 2px solid rgba(255, 255, 255, 0.3);
-    border-top-color: var(--white);
-    border-radius: 50%;
-    animation: spin 0.8s linear infinite;
-  }
-
-  .hidden {
-    display: none !important;
-  }
-
-  .form-status {
-    display: flex;
-    gap: 12px;
-    align-items: flex-start;
-    padding: 16px 20px;
-    border-radius: 8px;
-    font-size: 14px;
-    line-height: 1.5;
-    margin-top: 8px;
-  }
-
-  .success-status {
-    background: var(--green-light);
-    color: #2e7d32;
-    border: 1px solid rgba(76, 175, 80, 0.2);
-  }
-
-  .success-status svg {
-    color: var(--green);
-    flex-shrink: 0;
-  }
-
-  .error-status {
-    background: #fff5f5;
-    color: #c53030;
-    border: 1px solid rgba(229, 62, 62, 0.2);
-  }
-
-  .error-status svg {
-    color: #e53e3e;
-    flex-shrink: 0;
-  }
-
-  @keyframes spin {
-    to {
-      transform: rotate(360deg);
-    }
-  }
-
-  @media (max-width: 600px) {
-    .split-form-row {
+  @media (max-width: 800px) {
+    .contact-panel {
       grid-template-columns: 1fr;
     }
-    .form-container {
+
+    .contact-action {
       padding: 24px;
     }
-    .submit-btn {
-      width: 100%;
+
+    .whatsapp-float {
+      width: 54px;
+      height: 54px;
     }
   }
 </style>

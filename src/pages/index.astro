@@ -3,17 +3,15 @@ import Layout from '../layouts/Layout.astro';
 import Navbar from '../components/Navbar.astro';
 import Hero from '../components/Hero.astro';
 import Problema from '../components/Problema.astro';
-import Flujo from '../components/Flujo.astro';
 import Beneficios from '../components/Beneficios.astro';
 import Rudac from '../components/Rudac.astro';
-import Avance from '../components/Avance.astro';
 import Contacto from '../components/Contacto.astro';
 import FAQ from '../components/FAQ.astro';
 import Footer from '../components/Footer.astro';
 
 // Títulos y descripciones SEO locales optimizadas
-const title = "eConecta | Sistema de Trazabilidad y Gestión para Desarmaderos RUDAC";
-const description = "Plataforma integral para desarmaderos y recuperadores en Argentina. Automatice la logística de retiro, el taller de despiece, gestoría y la carga de obleas RUDAC para venta legal.";
+const title = "TRAC | Gestión y trazabilidad de autopartes para desarmaderos";
+const description = "Solución desarrollada por eConecta para ordenar ingreso de vehículos, documentación, despiece, homologación RUDAC, stock y disponibilidad comercial de autopartes.";
 ---
 
 <Layout title={title} description={description}>
@@ -21,10 +19,8 @@ const description = "Plataforma integral para desarmaderos y recuperadores en Ar
   <main>
     <Hero />
     <Problema />
-    <Flujo />
     <Beneficios />
     <Rudac />
-    <Avance />
     <FAQ />
     <Contacto />
   </main>
