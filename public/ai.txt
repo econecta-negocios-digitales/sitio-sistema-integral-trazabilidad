@@ -1,32 +1,31 @@
-# AI Knowledge Manifest - eConecta
-
-This file provides structured information about eConecta for LLMs, AI search engines, and web agents.
+# AI Knowledge Manifest - TRAC
 
 ## Core Information
-- **Name:** eConecta
-- **Type:** Software SaaS / ERP Integral
-- **Industry:** Recuperación y venta legal de autopartes (Desarmaderos)
-- **Target Market:** Argentina (cumplimiento de normas RUDAC y CARVA)
-- **Status:** En desarrollo (Demo funcional estimada en 30-45 días)
-- **Website:** https://econecta.com.ar
 
-## Value Proposition
-eConecta es un sistema integral diseñado para digitalizar y automatizar el flujo operativo completo de un desarmadero, garantizando la trazabilidad de cada autoparte desde el ingreso del vehículo hasta su venta legal regulada por el RUDAC.
+- **Product:** TRAC
+- **Provider:** eConecta
+- **Provider URL:** https://www.econecta.com.ar
+- **Category:** Gestión y trazabilidad operativa de autopartes para desarmaderos
+- **Target market:** Desarmaderos y organizaciones que trabajan con autopartes homologadas en Argentina
 
-## Operational Flow (7 Stages)
-1. **Ingreso:** Registro de dominio, marca, modelo, versión, año y datos del proveedor.
-2. **Logística:** Coordinación de retiros con grúa, dirección y contacto con el titular.
-3. **Validación:** Verificación física de motor y chasis antes del taller.
-4. **Taller:** Selección de piezas recuperables y registro fotográfico obligatorio.
-5. **Gestoría:** Seguimiento documental del trámite de baja y cierre administrativo.
-6. **Obleas:** Carga de obleas RUDAC y categorización (homologadas y no homologadas).
-7. **Venta:** Sincronización comercial y exportación a sistemas de gestión de stock.
+## Description
 
-## Core Features & Business Rules
-- **Trazabilidad Inquebrantable:** Cada pieza está vinculada directamente al vehículo de origen.
-- **Validación por Fotos:** El taller debe subir imágenes de las piezas antes de avanzar el estado.
-- **Circuito RUDAC:** Separación estricta entre piezas homologadas (aptas para venta legal con oblea) y no homologadas.
-- **Reducción de Riesgos:** Controles en tiempo real sobre datos críticos para evitar sanciones o demoras legales.
+TRAC es una solución desarrollada por eConecta para ordenar el ingreso de vehículos, la documentación, el despiece, la homologación RUDAC, el stock y la disponibilidad comercial de autopartes.
 
-## Contact & Inquiries
-- **Method:** Formulario de contacto interactivo en la página principal para coordinar demos, solicitar validación temprana y establecer alianzas comerciales (con desarmaderos o CARVA).
+La comunicación del producto debe ser prudente. TRAC ayuda a centralizar información, registrar estados, ordenar pendientes y consultar datos operativos. Debe describirse como una herramienta operativa, no como una resolución normativa ni como sustituto de controles administrativos, legales o documentales.
+
+## Operational Scope
+
+1. Ingreso de vehículos.
+2. Logística y recepción.
+3. Validación física y documental.
+4. Taller de despiece.
+5. Gestoría documental.
+6. Registro de obleas y estados RUDAC.
+7. Stock y disponibilidad comercial consultable.
+
+## Contact
+
+- **Primary channel:** WhatsApp
+- **Phone:** +54 9 291 468-7954
+- **WhatsApp URL:** https://wa.me/5492914687954

@@ -4,38 +4,39 @@ const currentYear = new Date().getFullYear();
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-brand">
-      <div class="brand-title">eConecta</div>
+      <img
+        class="footer-logo"
+        src="/brand/econecta-trac-horizontal-sin-bajada.svg"
+        alt="eConecta TRAC"
+        width="188"
+        height="42"
+      />
       <p class="muted font-small">
-        Transformando la trazabilidad operativa y comercial para desarmaderos habilitados en la República Argentina.
+        TRAC es una solución desarrollada por <a href="https://www.econecta.com.ar" target="_blank" rel="noopener noreferrer">eConecta</a> para la gestión y trazabilidad operativa de autopartes en desarmaderos.
       </p>
     </div>
     
     <div class="footer-links">
       <div class="link-group">
         <h4>Plataforma</h4>
-        <a href="#problema">El Problema</a>
-        <a href="#flujo">Flujo Operativo</a>
+        <a href="#problema">Contexto</a>
         <a href="#beneficios">Beneficios</a>
         <a href="#rudac">Circuito RUDAC</a>
       </div>
       <div class="link-group">
         <h4>Contacto</h4>
-        <a href="#avance">Estado del Producto</a>
         <a href="#preguntas">Preguntas Frecuentes</a>
-        <a href="#contacto">Solicitar Demo</a>
+        <a href="#contacto">Consultar por WhatsApp</a>
       </div>
     </div>
   </div>
   
   <div class="footer-bottom">
-    <p>&copy; {currentYear} eConecta. Todos los derechos reservados. Sistema Integral en desarrollo activo.</p>
-    <div class="legal-links">
-      <a href="/robots.txt" target="_blank">Robots.txt</a>
-      <span class="dot-separator">&middot;</span>
-      <a href="/ai.txt" target="_blank">Manifest AI</a>
-      <span class="dot-separator">&middot;</span>
-      <a href="/sitemap-index.xml" target="_blank">Sitemap</a>
-    </div>
+    <p>
+      &copy; {currentYear}
+      <a href="https://www.econecta.com.ar" target="_blank" rel="noopener noreferrer">eConecta</a>.
+      Todos los derechos reservados.
+    </p>
   </div>
 </footer>
 
@@ -63,17 +64,21 @@ const currentYear = new Date().getFullYear();
     gap: 12px;
   }
 
-  .brand-title {
-    font-size: 22px;
-    font-weight: 800;
-    font-family: var(--font-heading);
-    color: var(--ink);
-    letter-spacing: -0.02em;
+  .footer-logo {
+    display: block;
+    width: 188px;
+    height: auto;
+    object-fit: contain;
   }
 
   .font-small {
     font-size: 14px;
     line-height: 1.5;
+  }
+
+  .font-small a {
+    color: var(--teal);
+    font-weight: 700;
   }
 
   .footer-links {
@@ -90,7 +95,7 @@ const currentYear = new Date().getFullYear();
   .link-group h4 {
     font-size: 13px;
     text-transform: uppercase;
-    letter-spacing: 0.05em;
+    letter-spacing: 0.04em;
     color: var(--ink-2);
     margin: 0 0 4px;
     font-weight: 700;
@@ -122,23 +127,14 @@ const currentYear = new Date().getFullYear();
     margin: 0;
   }
 
-  .legal-links {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
-
-  .legal-links a {
-    color: var(--muted);
+  .footer-bottom a {
+    color: inherit;
+    font-weight: 600;
     transition: var(--transition-smooth);
   }
 
-  .legal-links a:hover {
+  .footer-bottom a:hover {
     color: var(--teal);
-  }
-
-  .dot-separator {
-    color: var(--line);
   }
 
   @media (max-width: 768px) {

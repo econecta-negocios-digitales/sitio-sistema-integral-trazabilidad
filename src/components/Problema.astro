@@ -5,31 +5,37 @@
     <div class="context-container">
       <span class="eyebrow">Contexto</span>
       <div class="rule"></div>
-      <h2>El circuito del desarmadero es demasiado importante para vivir disperso</h2>
+      <h2>El circuito del desarmadero necesita información ordenada en cada etapa</h2>
       <p class="copy">
-        La compra de vehículos siniestrados o dados de baja, la recuperación de piezas, la documentación y la homologación atraviesan varias áreas. Cuando ese proceso queda en papeles, planillas, mensajes y sistemas parciales, se vuelve difícil saber dónde está cada unidad y qué puede venderse legalmente.
+        Administración, logística, taller, gestoría documental y ventas trabajan sobre datos que cambian todos los días. Cuando la información queda repartida entre papeles, planillas, mensajes y sistemas parciales, se vuelve más difícil saber qué está pendiente, qué fue validado y qué piezas pueden avanzar.
       </p>
     </div>
     <div class="problem-list">
       <div class="problem-card">
-        <div class="problem-num">01</div>
+        <div class="problem-marker" aria-hidden="true">
+          <span></span>
+        </div>
         <div class="problem-body">
           <h3>Información fragmentada</h3>
           <p class="muted">Administración, taller, gestoría, grúa y venta trabajan con datos que no siempre están sincronizados.</p>
         </div>
       </div>
       <div class="problem-card">
-        <div class="problem-num">02</div>
+        <div class="problem-marker amber" aria-hidden="true">
+          <span></span>
+        </div>
         <div class="problem-body">
-          <h3>Riesgo documental</h3>
-          <p class="muted">Un dato incompleto, una foto faltante o una pieza mal registrada puede frenar el circuito operativo e iniciar contingencias legales.</p>
+          <h3>Pendientes documentales</h3>
+          <p class="muted">Un dato incompleto, una foto faltante o una pieza mal registrada puede generar atrasos, reprocesos o errores de registro.</p>
         </div>
       </div>
       <div class="problem-card">
-        <div class="problem-num">03</div>
+        <div class="problem-marker muted-marker" aria-hidden="true">
+          <span></span>
+        </div>
         <div class="problem-body">
           <h3>Poca visibilidad diaria</h3>
-          <p class="muted">Sin un tablero claro, el estado real de cada vehículo depende de consultas manuales, planillas informales y pérdidas de tiempo.</p>
+          <p class="muted">Sin estados claros, el seguimiento diario depende de consultas manuales, planillas informales y datos que no siempre coinciden.</p>
         </div>
       </div>
     </div>
@@ -50,38 +56,77 @@
     line-height: 1.15;
     color: var(--ink);
     margin-bottom: 24px;
-    letter-spacing: -0.01em;
+    letter-spacing: 0;
   }
 
   .problem-list {
     display: flex;
     flex-direction: column;
-    gap: 24px;
+    gap: 18px;
+    border-left: 1px solid var(--line);
+    padding-left: 24px;
   }
 
   .problem-card {
     display: flex;
-    gap: 20px;
-    padding: 24px;
-    background: var(--paper);
+    gap: 18px;
+    padding: 28px 28px 28px 24px;
+    background: var(--white);
     border: 1px solid var(--line);
-    border-radius: 12px;
+    border-radius: 6px;
     transition: var(--transition-smooth);
+    position: relative;
+  }
+
+  .problem-card::before {
+    content: "";
+    position: absolute;
+    left: -25px;
+    top: 32px;
+    width: 24px;
+    height: 1px;
+    background: var(--line);
   }
 
   .problem-card:hover {
-    transform: translateX(6px);
-    border-color: rgba(0, 166, 166, 0.3);
-    box-shadow: 0 4px 20px rgba(16, 42, 67, 0.05);
+    border-color: rgba(11, 143, 106, 0.34);
+    box-shadow: var(--shadow-soft);
   }
 
-  .problem-num {
-    font-family: var(--font-heading);
-    font-size: 28px;
-    font-weight: 800;
-    color: var(--teal);
-    line-height: 1;
-    opacity: 0.8;
+  .problem-marker {
+    width: 34px;
+    height: 34px;
+    border: 1px solid rgba(11, 143, 106, 0.34);
+    background: var(--teal-light);
+    border-radius: 6px;
+    flex: 0 0 auto;
+    display: grid;
+    place-items: center;
+  }
+
+  .problem-marker span {
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+    background: var(--teal);
+  }
+
+  .problem-marker.amber {
+    border-color: rgba(251, 167, 35, 0.42);
+    background: rgba(251, 167, 35, 0.12);
+  }
+
+  .problem-marker.amber span {
+    background: var(--amber);
+  }
+
+  .problem-marker.muted-marker {
+    border-color: var(--line);
+    background: var(--paper);
+  }
+
+  .problem-marker.muted-marker span {
+    background: var(--ink-2);
   }
 
   .problem-body h3 {
