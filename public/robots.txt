@@ -18,4 +18,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://econecta.com.ar/sitemap-index.xml
+Sitemap: https://trac.econecta.com.ar/sitemap-index.xml
