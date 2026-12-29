@@ -17,6 +17,22 @@ const ogImage = new URL("/hero-autopartes.png", canonicalURL);
 <html lang="es">
   <head>
     <meta charset="utf-8" />
+    <!-- Google Tag Manager: mismo contenedor que econecta.com.ar. Analytics y Meta salen de ahí; no instalarlos aparte. -->
+    <script is:inline>
+      // Mide solo en el dominio público; las vistas previas y localhost no envían datos.
+      if (location.hostname === 'trac.econecta.com.ar') {
+        (function(w,d,s,l,i){
+          w[l]=w[l]||[];
+          w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+          var f=d.getElementsByTagName(s)[0],
+          j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+          j.async=true;
+          j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+          f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-NVHBT56');
+      }
+    </script>
+    <!-- End Google Tag Manager -->
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/svg+xml" href="/brand/econecta-trac-favicon.svg" />
     <meta name="generator" content={Astro.generator} />
@@ -129,6 +145,15 @@ const ogImage = new URL("/hero-autopartes.png", canonicalURL);
   </head>
   <body>
     <slot />
+    <script is:inline>
+      // Registra el interés (whatsapp_intent) al tocar un botón de contacto. No es la conversión.
+      document.addEventListener('click', function (event) {
+        var link = event.target.closest('a[data-whatsapp-intent]');
+        if (!link) return;
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ event: 'whatsapp_intent', cta_location: link.dataset.whatsappIntent });
+      });
+    </script>
   </body>
 </html>
 

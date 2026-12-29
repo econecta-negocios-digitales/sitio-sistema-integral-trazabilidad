@@ -1,5 +1,5 @@
 ---
-const whatsappHref = "https://wa.me/5492914687954?text=Hola%2C%20quiero%20consultar%20por%20eConecta%20TRAC%20para%20ordenar%20la%20gesti%C3%B3n%20y%20trazabilidad%20operativa%20de%20mi%20desarmadero.";
+import { CONTACTO_URL } from '../lib/contacto';
 ---
 <section class="hero" id="inicio">
   <img
@@ -18,7 +18,7 @@ const whatsappHref = "https://wa.me/5492914687954?text=Hola%2C%20quiero%20consul
       TRAC es una solución desarrollada por <strong>eConecta</strong> para ordenar el ingreso del vehículo, la documentación, el despiece, la homologación RUDAC, el stock y la disponibilidad comercial de cada pieza.
     </p>
     <div class="actions">
-      <a class="button primary" href={whatsappHref} target="_blank" rel="noopener noreferrer">Consultar por WhatsApp</a>
+      <a class="button primary" href={CONTACTO_URL} target="_blank" rel="noopener" data-whatsapp-intent="trac_hero">Consultar por WhatsApp</a>
       <a class="button secondary" href="#beneficios">Ver beneficios</a>
     </div>
   </div>

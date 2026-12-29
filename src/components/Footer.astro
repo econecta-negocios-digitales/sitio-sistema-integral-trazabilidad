@@ -1,4 +1,5 @@
 ---
+import { PRIVACIDAD_URL } from '../lib/contacto';
 const currentYear = new Date().getFullYear();
 ---
 <footer class="footer">
@@ -27,6 +28,7 @@ const currentYear = new Date().getFullYear();
         <h4>Contacto</h4>
         <a href="#preguntas">Preguntas Frecuentes</a>
         <a href="#contacto">Consultar por WhatsApp</a>
+        <a href={PRIVACIDAD_URL} target="_blank" rel="noopener">Política de privacidad</a>
       </div>
     </div>
   </div>

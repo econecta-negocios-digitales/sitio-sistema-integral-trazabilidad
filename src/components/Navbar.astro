@@ -1,5 +1,5 @@
 ---
-const whatsappHref = "https://wa.me/5492914687954?text=Hola%2C%20quiero%20consultar%20por%20eConecta%20TRAC%20para%20ordenar%20la%20gesti%C3%B3n%20y%20trazabilidad%20operativa%20de%20mi%20desarmadero.";
+import { CONTACTO_URL } from '../lib/contacto';
 ---
 <header class="topbar">
   <a href="#" class="brand-container" aria-label="eConecta TRAC">
@@ -15,7 +15,7 @@ const whatsappHref = "https://wa.me/5492914687954?text=Hola%2C%20quiero%20consul
     <a href="#problema" class="nav-link">Contexto</a>
     <a href="#beneficios" class="nav-link">Beneficios</a>
     <a href="#rudac" class="nav-link">RUDAC</a>
-    <a href={whatsappHref} class="button-cta" target="_blank" rel="noopener noreferrer">Consultar</a>
+    <a href={CONTACTO_URL} class="button-cta" target="_blank" rel="noopener" data-whatsapp-intent="trac_header">Consultar</a>
   </nav>
 </header>
 
