@@ -1,4 +1,5 @@
 ---
+import { PRIVACIDAD_URL } from '../lib/contacto';
 const currentYear = new Date().getFullYear();
 ---
 <footer class="footer">
@@ -37,6 +38,7 @@ const currentYear = new Date().getFullYear();
       <a href="https://www.econecta.com.ar" target="_blank" rel="noopener noreferrer">eConecta</a>.
       Todos los derechos reservados.
     </p>
+    <a href={PRIVACIDAD_URL} target="_blank" rel="noopener">Política de privacidad</a>
   </div>
 </footer>
 
